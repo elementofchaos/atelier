@@ -1,3 +1,26 @@
+## [1.4.2](https://github.com/[secure]/atelier/compare/v1.4.1...v1.4.2) (2026-12-15)
+
+### Bug Fixes
+
+* **deps:** bump @babel/runtime from 8.1.3 to 8.1.5 ([#106](https://github.com/[secure]/atelier/issues/106)) [ci skip] ([68b04bc](https://github.com/[secure]/atelier/commit/68b04bc4460cea57d8e81ef7bf636ef9c93c1b69))
+* **deps:** bump @fontsource-variable/instrument-sans from 5.3.0 to 5.3.1 ([#109](https://github.com/[secure]/atelier/issues/109)) [ci skip] ([0b5a546](https://github.com/[secure]/atelier/commit/0b5a546fc3303f49ceeff78a6a909cf153be5f86))
+* **deps:** bump @fontsource/dm-serif-display from 5.3.0 to 5.3.1 ([#98](https://github.com/[secure]/atelier/issues/98)) [ci skip] ([65a1b70](https://github.com/[secure]/atelier/commit/65a1b702e74f2dc90c956fb231ebc99adb642214))
+* **deps:** bump @fontsource/ibm-plex-mono from 5.3.0 to 5.3.2 ([#108](https://github.com/[secure]/atelier/issues/108)) [ci skip] ([badf0e7](https://github.com/[secure]/atelier/commit/badf0e780823b1abaf6c97e2ca6618ecada0179c))
+* **deps:** bump @fontsource/vt323 from 5.3.0 to 5.3.1 ([#101](https://github.com/[secure]/atelier/issues/101)) [ci skip] ([0d464e5](https://github.com/[secure]/atelier/commit/0d464e54b7279ef72509d9a5598e1707c6bd0b27))
+* **deps:** bump @tanstack/react-query from 5.108.4 to 5.108.7 ([#102](https://github.com/[secure]/atelier/issues/102)) [ci skip] ([9c4e1a5](https://github.com/[secure]/atelier/commit/9c4e1a58a660c7b76fd8e6931c72543cdbd5aaf4))
+* **deps:** bump @types/react from 19.3.1 to 19.3.3 in the react group ([#94](https://github.com/[secure]/atelier/issues/94)) [ci skip] ([ba6afe2](https://github.com/[secure]/atelier/commit/ba6afe2774f06ade64289f7e9996a43a0b76bac0))
+* **deps:** bump @uiw/react-color-wheel from 2.10.4 to 2.10.6 ([#105](https://github.com/[secure]/atelier/issues/105)) [ci skip] ([fe10cd7](https://github.com/[secure]/atelier/commit/fe10cd7a40ff0bd92760647008ea7585855e3c58))
+* **deps:** bump axios from 1.21.1 to 1.22.0 ([#100](https://github.com/[secure]/atelier/issues/100)) [ci skip] ([43238ef](https://github.com/[secure]/atelier/commit/43238ef999cbd4bb710db338db26484170f88fa7))
+* **deps:** bump i18next from 27.2.10 to 27.2.11 ([#104](https://github.com/[secure]/atelier/issues/104)) [ci skip] ([2f3eb4f](https://github.com/[secure]/atelier/commit/2f3eb4fceef24eb82f310e2c2ceac9e18d5179ff))
+* **deps:** Bump nginx to 1.31.11 ([fb73429](https://github.com/[secure]/atelier/commit/fb73429eb3307170523c7aacf16f8f1057bfe796))
+* **deps:** bump oxlint from 1.95.0 to 1.97.0 ([#107](https://github.com/[secure]/atelier/issues/107)) [ci skip] ([408db6b](https://github.com/[secure]/atelier/commit/408db6bc6821c7bbf25c21f0068763e03e1bf2f9))
+* **deps:** bump prettier from 3.10.1 to 3.10.2 ([#103](https://github.com/[secure]/atelier/issues/103)) [ci skip] ([bfda3a7](https://github.com/[secure]/atelier/commit/bfda3a736dcb29516e847d80958a1815b7987796))
+* **deps:** bump the vite group across 1 directory with 3 updates ([#99](https://github.com/[secure]/atelier/issues/99)) [ci skip] ([902f87e](https://github.com/[secure]/atelier/commit/902f87ec5f18791e18e4791e3ec4f521f8ee6f26))
+
+### Continuous Integration
+
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#93](https://github.com/[secure]/atelier/issues/93)) [ci skip] ([cc7a53e](https://github.com/[secure]/atelier/commit/cc7a53e28d9f9f4be307a854cf92441b5297a7d2))
+
 ## [1.4.1](https://github.com/[secure]/atelier/compare/v1.4.0...v1.4.1) (2026-12-03)
 
 ### Bug Fixes
