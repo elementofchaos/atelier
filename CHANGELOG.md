@@ -1,3 +1,9 @@
+## [1.4.3](https://github.com/[secure]/atelier/compare/v1.4.2...v1.4.3) (2026-12-20)
+
+### Bug Fixes
+
+* new URL ([045b88d](https://github.com/[secure]/atelier/commit/045b88d45afab7acbad85d1aa72136b6a5d31ae3))
+
 ## [1.4.2](https://github.com/[secure]/atelier/compare/v1.4.1...v1.4.2) (2026-12-15)
 
 ### Bug Fixes
