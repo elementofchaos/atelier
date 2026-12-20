@@ -31,7 +31,7 @@ export function Layout() {
     <div className={page.shellClass}>
       <header className="topbar">
         <NavLink to={PATHS.HOME} className="brand-mark">
-          LENA IMDAHL / ATELIER
+          elementofchaos / ATELIER
         </NavLink>
         <nav className="main-nav" aria-label={t("nav.label")}>
           <NavLink to={PATHS.HOME} end>

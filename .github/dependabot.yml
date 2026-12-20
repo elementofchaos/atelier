@@ -2,7 +2,7 @@ version: 2
 updates:
   - package-ecosystem: docker
     assignees:
-      - lenaimdahl
+      - elementofchaos
     commit-message:
       prefix: fix(deps)
     directory: /
@@ -18,7 +18,7 @@ updates:
     schedule:
       interval: weekly
     assignees:
-      - lenaimdahl
+      - elementofchaos
     commit-message:
       prefix: fix(deps)
       prefix-development: chore(deps-dev)
@@ -48,7 +48,7 @@ updates:
     schedule:
       interval: weekly
     assignees:
-      - lenaimdahl
+      - elementofchaos
     commit-message:
       prefix: fix(deps)
     cooldown:
@@ -60,7 +60,7 @@ updates:
     schedule:
       interval: weekly
     assignees:
-      - lenaimdahl
+      - elementofchaos
     commit-message:
       prefix: ci(deps)
     cooldown:

@@ -14,15 +14,15 @@ import (
 	"strings"
 	"time"
 
+	"github.com/elementofchaos/atelier/backend/models"
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
-	"github.com/lenaimdahl/atelier/backend/models"
 )
 
 //go:embed catalog/books.txt
 var catalogFile string
 
-const userAgent = "atelier-showcase/0.1 (https://github.com/lenaimdahl/atelier)"
+const userAgent = "atelier-showcase/0.1 (https://github.com/elementofchaos/atelier)"
 
 const openLibrarySearchURL = "https://openlibrary.org/search.json"
 

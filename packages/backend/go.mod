@@ -1,4 +1,4 @@
-module github.com/lenaimdahl/atelier/backend
+module github.com/elementofchaos/atelier/backend
 
 go 1.26.5
 

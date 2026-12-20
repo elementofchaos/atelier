@@ -12,9 +12,9 @@ import (
 	"sync"
 	"time"
 
+	"github.com/elementofchaos/atelier/backend/models"
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
-	"github.com/lenaimdahl/atelier/backend/models"
 )
 
 const maxFavoriteBodyBytes = 1 << 10
