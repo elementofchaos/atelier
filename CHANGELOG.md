@@ -1,3 +1,20 @@
+## [1.4.4](https://github.com/[secure]/atelier/compare/v1.4.3...v1.4.4) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** bump @babel/runtime from 8.1.5 to 8.1.8 ([#117](https://github.com/[secure]/atelier/issues/117)) ([21b087c](https://github.com/[secure]/atelier/commit/21b087c5bcf7724b632d2c8f439bfa3f1a8c54bc))
+* **deps:** bump @types/node from 26.6.11 to 26.6.12 ([#113](https://github.com/[secure]/atelier/issues/113)) [ci skip] ([8f00922](https://github.com/[secure]/atelier/commit/8f00922889f12214072feca4719db16c0dc96942))
+* **deps:** bump @types/react ([#110](https://github.com/[secure]/atelier/issues/110)) [ci skip] ([f857f1d](https://github.com/[secure]/atelier/commit/f857f1dc7257e25b6d6ccf56e23c194cbbe8befc))
+* **deps:** bump @uiw/react-color-wheel from 2.10.6 to 2.10.9 ([#116](https://github.com/[secure]/atelier/issues/116)) [ci skip] ([32bf6fe](https://github.com/[secure]/atelier/commit/32bf6feb2c8e3ac06f03ac0b255b3af3f65f4d83))
+* **deps:** bump i18next from 27.2.11 to 27.2.13 ([#114](https://github.com/[secure]/atelier/issues/114)) [ci skip] ([d94ca8c](https://github.com/[secure]/atelier/commit/d94ca8ce43073ad02f745979ba04fd1d4c4a5027))
+* **deps:** bump oxlint from 1.97.0 to 1.98.0 ([#112](https://github.com/[secure]/atelier/issues/112)) [ci skip] ([918fb4e](https://github.com/[secure]/atelier/commit/918fb4ed54e9112b6bebbd8ac43164adda3dba71))
+* **deps:** bump prettier from 3.10.2 to 3.10.3 ([#115](https://github.com/[secure]/atelier/issues/115)) [ci skip] ([ecc56c8](https://github.com/[secure]/atelier/commit/ecc56c835c15b75d4c307c217f83bd7460bd8917))
+* **deps:** bump vite ([#111](https://github.com/[secure]/atelier/issues/111)) [ci skip] ([6c8a743](https://github.com/[secure]/atelier/commit/6c8a7435419f6861f777b4edd959bcb8bae17e72))
+
+### Continuous Integration
+
+* add weekly image rebuild ([#118](https://github.com/[secure]/atelier/issues/118)) ([e91f9c1](https://github.com/[secure]/atelier/commit/e91f9c1287b96e74ee59198070a5695c6ed3fcbb))
+
 ## [1.4.3](https://github.com/[secure]/atelier/compare/v1.4.2...v1.4.3) (2026-12-20)
 
 ### Bug Fixes
