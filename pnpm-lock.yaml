@@ -37,8 +37,8 @@ catalogs:
       specifier: 19.3.0
       version: 19.3.0
     '@uiw/react-color-wheel':
-      specifier: 2.10.6
-      version: 2.10.6
+      specifier: 2.10.9
+      version: 2.10.9
     '@vitejs/plugin-react':
       specifier: 6.3.1
       version: 6.3.1
@@ -138,7 +138,7 @@ importers:
         version: 5.108.7(@types/react@19.3.4)(react@19.3.1)
       '@uiw/react-color-wheel':
         specifier: 'catalog:'
-        version: 2.10.6(@babel/runtime@8.1.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 2.10.9(@babel/runtime@8.1.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       axios:
         specifier: 'catalog:'
         version: 1.22.0
@@ -662,20 +662,20 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@uiw/color-convert@2.10.6':
-    resolution: {integrity: sha512-yCZAe83tzZBzqLUhHLzsrMlfcGvSVMd2KgqeJCtbXInC21YBmOOvwCakjj7ikwFwECEkK0WfmdmhbO77DLMmEw==}
+  '@uiw/color-convert@2.10.9':
+    resolution: {integrity: sha512-L2PjeM5eicCUo5cf1jXnMMDBSWi9eI0W+r5BeI1mk/4SpAuU4OMRh2caBxRNW+gZwgwsIpeucjGwtc/H2FIDKQ==}
     peerDependencies:
       '@babel/runtime': '>=7.19.0'
 
-  '@uiw/react-color-wheel@2.10.6':
-    resolution: {integrity: sha512-x5E3DDLqkvfYwx8tJIfPLHJDBhpTpG50SeBxgABkK8rFywOdgWrZH40Xkxl6Brtt9MQ52owLtsildZ3ZmYEW6w==}
+  '@uiw/react-color-wheel@2.10.9':
+    resolution: {integrity: sha512-1/PUkhgLeHAb9P1xBwR/5aGyDAVThn7b3ttY2HalwLpe9uYLRH9excXczwVG9YWouF34P1gNFypkvv1PwMPyfQ==}
     peerDependencies:
       '@babel/runtime': '>=7.19.0'
       react: '>=16.9.0'
       react-dom: '>=16.9.0'
 
-  '@uiw/react-drag-event-interactive@2.10.6':
-    resolution: {integrity: sha512-sF/+f4o2PlL23RMpFz1Q5PdBg68NrcDIok+L+zemqDGFa3omsijlizn2BND63+NpsABRBySxO5ysUXUqk4FxIA==}
+  '@uiw/react-drag-event-interactive@2.10.9':
+    resolution: {integrity: sha512-yxlXEFYBJhrl2KAxplsRbF4q1+d1q2MPUOFzI9vZhVFpcd5jCTPuVf7RppDPd7IuIqkP4UF0l/sHC9Fyl84vZw==}
     peerDependencies:
       '@babel/runtime': '>=7.19.0'
       react: '>=16.9.0'
@@ -1822,19 +1822,19 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@uiw/color-convert@2.10.6(@babel/runtime@8.1.5)':
+  '@uiw/color-convert@2.10.9(@babel/runtime@8.1.5)':
     dependencies:
       '@babel/runtime': 8.1.5
 
-  '@uiw/react-color-wheel@2.10.6(@babel/runtime@8.1.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@uiw/react-color-wheel@2.10.9(@babel/runtime@8.1.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@babel/runtime': 8.1.5
-      '@uiw/color-convert': 2.10.6(@babel/runtime@8.1.5)
-      '@uiw/react-drag-event-interactive': 2.10.6(@babel/runtime@8.1.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@uiw/color-convert': 2.10.9(@babel/runtime@8.1.5)
+      '@uiw/react-drag-event-interactive': 2.10.9(@babel/runtime@8.1.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@uiw/react-drag-event-interactive@2.10.6(@babel/runtime@8.1.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@uiw/react-drag-event-interactive@2.10.9(@babel/runtime@8.1.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@babel/runtime': 8.1.5
       react: 19.3.1
