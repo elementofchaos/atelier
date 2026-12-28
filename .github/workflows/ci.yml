@@ -192,7 +192,7 @@ jobs:
 
       - name: Publish Release and Docker images
         id: publish_release
-        uses: ffflorian/actions/docker-image-release@83b8d7dce00aa38dea675be1e8174b5d46aae343
+        uses: ffflorian/actions/docker-image-release@fd5ad476a1a1e64de1f8e64506dfce53652bc31c
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           git_author: 'elementofchaos'
