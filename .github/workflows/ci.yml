@@ -215,7 +215,7 @@ jobs:
       deployments: write
     steps:
       - name: Deploy
-        uses: ffflorian/actions/coolify-deploy@83b8d7dce00aa38dea675be1e8174b5d46aae343
+        uses: ffflorian/actions/coolify-deploy@fd5ad476a1a1e64de1f8e64506dfce53652bc31c
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           environment: frontend-production
@@ -237,7 +237,7 @@ jobs:
       deployments: write
     steps:
       - name: Deploy
-        uses: ffflorian/actions/coolify-deploy@83b8d7dce00aa38dea675be1e8174b5d46aae343
+        uses: ffflorian/actions/coolify-deploy@fd5ad476a1a1e64de1f8e64506dfce53652bc31c
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           environment: backend-production
