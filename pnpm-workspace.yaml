@@ -16,7 +16,7 @@ catalog:
   "@vitejs/plugin-react": 6.3.1
   axios: 1.23.0
   culori: 4.0.2
-  i18next: 27.2.13
+  i18next: 27.2.16
   json-schema-to-typescript: 16.0.0
   oxlint: 1.99.0
   p5: 2.4.0
