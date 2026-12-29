@@ -14,7 +14,7 @@ catalog:
   "@types/react-dom": 19.3.0
   "@uiw/react-color-wheel": 2.10.11
   "@vitejs/plugin-react": 6.3.1
-  axios: 1.22.0
+  axios: 1.23.0
   culori: 4.0.2
   i18next: 27.2.13
   json-schema-to-typescript: 16.0.0
