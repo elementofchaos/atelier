@@ -1,3 +1,22 @@
+## [1.4.5](https://github.com/[secure]/atelier/compare/v1.4.4...v1.4.5) (2026-12-29)
+
+### Bug Fixes
+
+* **deps:** bump @tanstack/react-query from 5.108.7 to 5.108.9 ([#126](https://github.com/[secure]/atelier/issues/126)) [ci skip] ([9e2b131](https://github.com/[secure]/atelier/commit/9e2b131d94f1d3b492afd5c7bc38e291b5038039))
+* **deps:** bump @uiw/react-color-wheel from 2.10.9 to 2.10.11 ([#127](https://github.com/[secure]/atelier/issues/127)) [ci skip] ([f1a842a](https://github.com/[secure]/atelier/commit/f1a842ab24c8ff261ffa4a7b658ea048bdfe0e06))
+* **deps:** bump axios from 1.22.0 to 1.23.0 ([#123](https://github.com/[secure]/atelier/issues/123)) [ci skip] ([7dfef81](https://github.com/[secure]/atelier/commit/7dfef8170402f2c59c67ecf2ab6dad7950f45cb8))
+* **deps:** bump i18next from 27.2.13 to 27.2.16 ([#122](https://github.com/[secure]/atelier/issues/122)) [ci skip] ([c63e24e](https://github.com/[secure]/atelier/commit/c63e24e1ae8d8ed7e39f6a6f7ceb9f5aefcf6a7d))
+* **deps:** bump oxlint from 1.98.0 to 1.99.0 ([#125](https://github.com/[secure]/atelier/issues/125)) [ci skip] ([4e742db](https://github.com/[secure]/atelier/commit/4e742dbda99d46104e5539bbc0ed0e4a1989cb3a))
+* **deps:** bump react-i18next from 18.0.3 to 18.0.4 ([#129](https://github.com/[secure]/atelier/issues/129)) [ci skip] ([0d81b22](https://github.com/[secure]/atelier/commit/0d81b22cd4f226fd99841d2b23b43e5ed3a7f071))
+* **deps:** bump react-router-dom from 7.18.7 to 7.18.8 ([#128](https://github.com/[secure]/atelier/issues/128)) [ci skip] ([249a6a6](https://github.com/[secure]/atelier/commit/249a6a64edf282c19549e1d103319c222b18e8be))
+* **deps:** bump the vite group across 1 directory with 2 updates ([#121](https://github.com/[secure]/atelier/issues/121)) ([f2a4669](https://github.com/[secure]/atelier/commit/f2a4669cec87ae98b2401d770b25e7a9c1b06dda))
+* **deps:** bump typescript from 7.0.2 to 7.1.2 ([#124](https://github.com/[secure]/atelier/issues/124)) [ci skip] ([6c0b9c4](https://github.com/[secure]/atelier/commit/6c0b9c4c5896a90f3ad24d439bb01ca25c00f0e9))
+
+### Continuous Integration
+
+* **deps:** bump ffflorian/actions/coolify-deploy from 1.30.14 to 1.31.1 ([#119](https://github.com/[secure]/atelier/issues/119)) [ci skip] ([b8bee29](https://github.com/[secure]/atelier/commit/b8bee296735dc8bea264d2b5ee35801a35c3f25e))
+* **deps:** bump ffflorian/actions/docker-image-release ([#120](https://github.com/[secure]/atelier/issues/120)) [ci skip] ([e5792af](https://github.com/[secure]/atelier/commit/e5792af38f650ece1cab63e0127404cec7165ca9))
+
 ## [1.4.4](https://github.com/[secure]/atelier/compare/v1.4.3...v1.4.4) (2026-12-22)
 
 ### Bug Fixes
